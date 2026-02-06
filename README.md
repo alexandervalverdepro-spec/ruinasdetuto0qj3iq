@@ -1,1 +1,0 @@
-# ruinasdetuto0qj3iq
